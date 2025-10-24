@@ -1,0 +1,5 @@
+{
+  "name": "FashionTone Studio",
+  "description": "An AI-powered fashion editing app that allows users to upload an image, change clothing colors using various palettes, and visually style it like a magazine cover. It supports custom colors, seasonal palettes, and different magazine styles, with a final high-resolution download option.",
+  "requestFramePermissions": []
+}
